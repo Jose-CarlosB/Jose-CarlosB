@@ -124,20 +124,48 @@ Generative AI · Vision-Language Models
   <img src="https://img.shields.io/badge/Enterprise_Solutions-1F2937?style=for-the-badge"/>
 </p>
 
----
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img width="65%" src="https://streak-stats.demolab.com/?user=TU_USUARIO&theme=tokyonight&hide_border=true"/>
+  <img 
+    width="48%" 
+    src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" 
+    alt="GitHub Stats"
+  />
+  <img 
+    width="40%" 
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" 
+    alt="Most Used Languages"
+  />
 </p>
 
 ---
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img 
+    width="65%" 
+    src="https://streak-stats.demolab.com/?user=TU_USUARIO&theme=tokyonight&hide_border=true" 
+    alt="GitHub Streak"
+  />
+</p>
+
+---
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img 
+    width="95%" 
+    src="https://github-readme-activity-graph.vercel.app/graph?username=TU_USUARIO&theme=tokyo-night&hide_border=true&area=true" 
+    alt="Contribution Activity"
+  />
+</p>
+
+---
+
 
 ## 📈 Contribution Activity
 
